@@ -1,5 +1,5 @@
 ## Contact Me
-
+https://goteh200001000.md
 - Blog: [I Failed the Turing Test](https://vinta.ws/code/)
 - Newsletter: [The Net is Vast and Infinite](https://thenetisvastandinfinite.com/)
 - Twitter: [@vinta](https://x.com/vinta)
